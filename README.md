@@ -2,6 +2,11 @@
 
 Work in progress
 
+## Todo
+
+- [ ] Create sick porfolio
+- [ ] Deploy
+
 ## Fonts
 
 This project includes the following fonts, licensed under the SIL Open Font License 1.1:
@@ -9,3 +14,4 @@ This project includes the following fonts, licensed under the SIL Open Font Lice
 - Briem Hand
 - Gupter
 - Istok Web
+
