@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+@theme{
+    --color-background: #EEEBE8;
+    --color-brown: #745656;
+    --color-brown-light: #967777;
+}
+
+@font-face {
+    font-family: Gupter-Bold;
+    src: url('font/Gupter-Bold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: bold;
+    font-dysplay: swap;
+}
+
+@font-face {
+    font-family: Gupter-Medium;
+    src: url('font/Gupter-Medium.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-dysplay: swap;
+}
+
+@font-face {
+    font-family: Gupter-Regular;
+    src: url('font/Gupter-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: BriemHand-Reguar;
+    src: url('font/BriemHand-Regular.woff2') format('woff2');
+    font-weight: 400;
+    fonr-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: BriemHand-Light;
+    src: url('font/BriemHand-Light.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Istok_Web-Regular;
+    src: url('font/IstokWeb-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
