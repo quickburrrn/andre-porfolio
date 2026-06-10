@@ -9,16 +9,15 @@
     }
 </script>
 
-<div class="mx-10 my-10">
-
-    <h1 class="text-6xl/20 title-regular"> 
+<div class="mx-10 mt-3"> 
+    <h1 class="text-6xl/17 title-regular "> 
         Nokk en <br> 
         <p class="title-bold text-brown">Portfolio</p>
     </h1>
 
-    <p class="handwriting-regular mb-20">Av Andre Hansen</p>
+    <p class="handwriting-regular mb-20 text-sm">Av Andre Hansen</p>
 
-    <div class="istok_web-regular mb-30 text-sm">
+    <div class="istok_web-regular mb-25 text-sm">
         <p>Gratulerer! du er besøkende</p> 
         
         <article>
@@ -36,14 +35,15 @@
     </div>
 
 
-    <div class="h-50%">
+    <div class="h-70 bg-black">
         <Canvas>
             <Scene />
         </Canvas>
     </div>
 
-    <button>Kult, bare ta meg til spillet</button>
 </div>
+
+<button class="drop-shadow-lg absolute right-[7%] mb-6 bottom-0 py-5 px-7 bg-white rounded-full text-sm">Kult, bare ta meg til spillet</button>
 
 
 
@@ -53,7 +53,7 @@
     }
     
     .title-regular {
-        font-family: 'Grupter-Regular', serif;
+        font-family: 'Gupter-Regular', serif;
     }
 
     .title-medium {
